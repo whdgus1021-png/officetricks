@@ -60,7 +60,21 @@
 - 그 밖에 셀러 마진·재고 관리, 견적·계약·세금계산서 세트, AI 업무 프롬프트북 등을 같은 프로필에서 판매합니다.
 - 가격은 상품마다 12,000원~19,000원대이며, 프로필 페이지에 표시되는 가격이 기준입니다.
 
-영문 툴킷(English toolkit)은 **Whop**에 준비 중입니다. 공개되면 이 README에 링크를 추가합니다.
+---
+
+## 영문 툴킷 — 업무 자동화 ROI 계산 (English toolkit)
+
+업무 자동화에 돈을 쓰기 전에 **몇 달 만에 회수되는지** 계산하는 영문 엑셀 모델입니다.
+수작업 인건비, 구축 비용(7단계), 운영비를 넣으면 순월이익·회수 기간·12개월 수익률·손익분기 도입률이 나옵니다.
+해외 판매 채널인 Whop(**OpsStack Lab**)에서 판매합니다.
+
+| 상품 | 구성 | 가격 | 보기 |
+|---|---|---|---|
+| **AI Automation ROI & Ops Cost Calculator Pack** | ROI 워크북 10시트(수식 394개) + 의사결정 가이드 13쪽 · 1비즈니스 1사용자 | US$49 | [Whop에서 보기](https://whop.com/whdgus1021-png-github-io/ai-automation-roi-calculator/) |
+| **AI Automation ROI & Ops Cost Team Pack** | 위 구성 + 사례집 5종(청구서 처리·리포트·리드 팔로업·지원 트리아지·온보딩) + 원페이지 사업사례 템플릿 · 1비즈니스 내부 무제한 | US$99 | [Whop에서 보기](https://whop.com/whdgus1021-png-github-io/ai-automation-roi-team-pack/) |
+
+Excel 2016 이상, Microsoft 365, Google Sheets에서 열립니다. 매크로 없음, 통화 단위 무관.
+계산·기획 모델이며 회계·법률 자문이 아닙니다.
 
 ---
 
@@ -72,6 +86,7 @@
 | X | <https://x.com/officetricks_kr> | 짧은 실무 팁과 새 파일 소식 |
 | 크몽 | <https://kmong.com/@%EC%98%A4%ED%94%BC%EC%8A%A4%EC%B9%98%ED%8A%B8%ED%82%A4%EB%9E%A9> | 유료 풀버전 서식 |
 | OpsStack Guide (영문) | <https://whdgus1021-png.github.io/opsstack-guide/> | 업무 자동화 도구 비교·운영 가이드 |
+| Whop (영문) | <https://whop.com/whdgus1021-png-github-io/> | 영문 ROI 계산 툴킷 — $49 단일 팩 / $99 팀 팩 |
 
 ---
 
@@ -85,6 +100,7 @@
 
 - 2026-11-22: 저장소 초안 구성. 무료 미니 계산기 2종과 체크리스트 2종 공개.
 - 2026-11-29: 공개 저장소로 배포. 운영 채널(블로그·X·크몽·OpsStack Guide) 정리.
+- 2026-11-30: 영문 ROI 계산 툴킷 2종($49·$99) Whop 공개 — README에 상품 링크 추가.
 
 ## 문의
 
