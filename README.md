@@ -104,6 +104,7 @@ Excel 2016 이상, Microsoft 365, Google Sheets에서 열립니다. 매크로 �
 | X | <https://x.com/officetricks_kr> | 짧은 실무 팁과 새 파일 소식 |
 | 크몽 | <https://kmong.com/@%EC%98%A4%ED%94%BC%EC%8A%A4%EC%B9%98%ED%8A%B8%ED%82%A4%EB%9E%A9> | 유료 풀버전 서식 |
 | OpsStack Guide (영문) | <https://whdgus1021-png.github.io/opsstack-guide/> | 업무 자동화 도구 비교·운영 가이드 |
+| 가격로그 | <https://whdgus1021-png.github.io/coupang-pick-hub/> | 쿠팡 고가 상품(로봇청소기·노트북·카매트)의 확인 가격과 날짜별 가격 기록 — 같은 운영자가 직접 확인한 값만 올립니다 |
 | Whop (영문) | <https://whop.com/whdgus1021-png-github-io/> | 영문 ROI 계산 툴킷 — $49 단일 팩 / $99 팀 팩 |
 
 ---
@@ -120,6 +121,7 @@ Excel 2016 이상, Microsoft 365, Google Sheets에서 열립니다. 매크로 �
 - 2026-11-29: 공개 저장소로 배포. 운영 채널(블로그·X·크몽·OpsStack Guide) 정리.
 - 2026-11-30: 영문 ROI 계산 툴킷 2종($49·$99) Whop 공개 — README에 상품 링크 추가.
 - 2026-12-04: 전자책 3종(부크크)과 크티 스토어, 브라우저 확장 '표한장' 링크 추가.
+- 2026-12-06: 운영 채널에 '가격로그'(쿠팡 고가 상품 가격 기록) 추가.
 
 ## 문의
 
