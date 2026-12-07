@@ -68,6 +68,7 @@
 | **프리랜서 3.3% 세금 실전 가이드** | 3.3% 원천징수, 단순·기준경비율 판정, 종합소득세 신고 순서 | [부크크](https://bookk.co.kr/bookStore/6b0ece7e054d10c247d67ffc) |
 | **퇴사 정산 실전 가이드** | 퇴직금·연차수당 계산, 퇴사 서류, 실업급여 신청 흐름 | [부크크](https://bookk.co.kr/bookStore/6b0ecec540b6198d847b762d) |
 | **2027 연차·휴가 실전 가이드** | 2027년 연차 발생·분할사용, 2026년 말 휴게시간 제도 변경 | [부크크](https://bookk.co.kr/bookStore/6b124d4a85ccdd20ec5e60a2) |
+| **주택청약 1순위 실전 가이드** | 청약통장 1순위 판정, 예치금, 가점 84점, 특별공급 6종 | [부크크](https://bookk.co.kr/bookStore/6b1592853497a5c8c6fa397f) |
 
 같은 전자책과 엑셀 템플릿은 크티에서도 판매합니다 — [ctee.kr/place/officetricks](https://ctee.kr/place/officetricks)
 
@@ -76,6 +77,7 @@
 브라우저에서 보는 표를 클릭 한 번에 엑셀 파일로 저장하는 확장 프로그램입니다. 관리 대장을 손으로 옮겨 적을 때 쓰면 편합니다.
 
 - Edge 추가 기능에서 무료 설치 — [표한장](https://microsoftedge.microsoft.com/addons/detail/jgmfhjfmmcipaddpobefghkopkilaoen)
+- Firefox 추가 기능에서도 무료 설치 — [표한장 (Firefox)](https://addons.mozilla.org/addon/%ED%91%9C%ED%95%9C%EC%9E%A5-%EC%9B%B9-%ED%91%9C%EB%A5%BC-%EC%97%91%EC%85%80%EB%A1%9C/)
 - 가격은 상품마다 12,000원~19,000원대이며, 프로필 페이지에 표시되는 가격이 기준입니다.
 
 ---
@@ -122,6 +124,7 @@ Excel 2016 이상, Microsoft 365, Google Sheets에서 열립니다. 매크로 �
 - 2026-11-30: 영문 ROI 계산 툴킷 2종($49·$99) Whop 공개 — README에 상품 링크 추가.
 - 2026-12-04: 전자책 3종(부크크)과 크티 스토어, 브라우저 확장 '표한장' 링크 추가.
 - 2026-12-06: 운영 채널에 '가격로그'(쿠팡 고가 상품 가격 기록) 추가.
+- 2026-12-07: 《주택청약 1순위 실전 가이드》 부크크 링크, Firefox 스토어 링크 추가.
 
 ## 문의
 
