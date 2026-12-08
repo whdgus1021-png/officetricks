@@ -109,6 +109,14 @@ Excel 2016 이상, Microsoft 365, Google Sheets에서 열립니다. 매크로 �
 | 가격로그 | <https://whdgus1021-png.github.io/coupang-pick-hub/> | 쿠팡 고가 상품(로봇청소기·노트북·카매트)의 확인 가격과 날짜별 가격 기록 — 같은 운영자가 직접 확인한 값만 올립니다 |
 | Whop (영문) | <https://whop.com/whdgus1021-png-github-io/> | 영문 ROI 계산 툴킷 — $49 단일 팩 / $99 팀 팩 |
 
+### 같은 운영자의 개발·마케팅 도구 (OpsStack Lab)
+
+문서·세무와는 별개로, 웹사이트가 AI 검색(ChatGPT·Perplexity·Gemini)에 인용되기 좋은 상태인지 점검하는 무료 도구와 CI 검사를 운영합니다. 개발자·마케터에게 넘길 일이 있을 때만 보시면 됩니다.
+
+- **GEO Check** — 페이지 하나를 100점으로 진단하고 고칠 목록을 뽑는 무료 브라우저 도구 · <https://whdgus1021-png.github.io/geo-check/>
+- **geocheck-ci** — 같은 검사를 배포마다 자동으로 돌려 기준 미달이면 빌드를 실패시키는 무료 CLI·GitHub Action(MIT) · <https://github.com/whdgus1021-png/geocheck-ci>
+- **OpsStack Guide** — Make·Zapier·n8n·HubSpot 요금을 플랜 한도 기준으로 비교하는 영문 사이트 · <https://whdgus1021-png.github.io/opsstack-guide/>
+
 ---
 
 ## 사용 규칙
@@ -125,6 +133,7 @@ Excel 2016 이상, Microsoft 365, Google Sheets에서 열립니다. 매크로 �
 - 2026-12-04: 전자책 3종(부크크)과 크티 스토어, 브라우저 확장 '표한장' 링크 추가.
 - 2026-12-06: 운영 채널에 '가격로그'(쿠팡 고가 상품 가격 기록) 추가.
 - 2026-12-07: 《주택청약 1순위 실전 가이드》 부크크 링크, Firefox 스토어 링크 추가.
+- 2026-12-08: 같은 운영자의 개발·마케팅 도구(GEO Check·geocheck-ci·OpsStack Guide) 안내 섹션 추가.
 
 ## 문의
 
